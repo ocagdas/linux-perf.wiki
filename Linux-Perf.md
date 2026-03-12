@@ -175,6 +175,6 @@ That saves a great deal of ceremonial keyboard abuse.
 ## Investigation paths
 
 - [CPU bound investigation](./linux-perf-cpu-bound)
-- [I O bound investigation](./io-bound.md)
-- [Memory bound investigation](./memory-bound.md)
-- [Syscall bound investigation](./syscall-bound.md)
+- [I O bound investigation](./linux-perf-io-bound)
+- [Memory bound investigation](./linux-perf-memory-bound)
+- [Syscall bound investigation](./linux-perf-syscall-bound)
