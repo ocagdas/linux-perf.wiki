@@ -163,13 +163,6 @@ The real skill is learning how to connect:
 
 That is the foundation of Linux performance investigation.
 
-## Investigation paths
-
-- [CPU bound investigation](./cpu-bound.md)
-- [I O bound investigation](./io-bound.md)
-- [Memory bound investigation](./memory-bound.md)
-- [Syscall bound investigation](./syscall-bound.md)
-
 ## Guiding rule
 
 Start wide.  
@@ -179,8 +172,9 @@ Then optimise the right thing.
 
 That saves a great deal of ceremonial keyboard abuse.
 
-# Sections
-## [CPU Bound](https://github.com/ocagdas/linux-perf/wiki/CPU-Bound) 
-##
-##
-##
+## Investigation paths
+
+- [CPU bound investigation](./cpu-bound.md)
+- [I O bound investigation](./io-bound.md)
+- [Memory bound investigation](./memory-bound.md)
+- [Syscall bound investigation](./syscall-bound.md)
